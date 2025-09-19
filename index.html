@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vietnamese Cuisine</title>
+  <link rel="stylesheet" href="styleindex.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="logo" alt="Logo">
+    </div>
+    <div class="search">
+      <input type="text" placeholder="Search in website">
+      <button>Search</button>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Menu</a></li>
+      <li><a href="#">Events</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Banner -->
+  <section class="banner">
+    <img src="Res.jpg" alt="Restaurant">
+    <div class="form">
+      <h3>Your registration information</h3>
+      <label>First Name</label>
+      <input type="text" placeholder="Your name">
+      <label>Last Name</label>
+      <input type="text" placeholder="Your last name">
+      <label>Your Phone</label>
+      <input type="text" placeholder="Your phone number">
+      <button>Send</button>
+    </div>
+  </section>
+
+  <!-- List of Dishes -->
+  <section class="dishes">
+    <h2>LIST OF DISHES</h2>
+    <div class="dish">
+      <img src="Shampoo.jpg" alt="">
+      <p>Bamboo shoot, shrimp and meat salad<br>Price : $10</p>
+      <button onclick="addToCart('Bamboo salad', 10)">Add to Cart</button>
+    </div>
+    <div class="dish">
+      <img src="SpringRolls.jpg" alt="">
+      <p>Fried spring rolls<br>Price : $8</p>
+      <button onclick="addToCart('Fried spring rolls', 8)">Add to Cart</button>
+    </div>
+    <div class="dish">
+      <img src="GrilledChicken.jpg" alt="">
+      <p>Grilled chicken wings with salt and chili<br>Price : $14</p>
+      <button onclick="addToCart('Grilled chicken wings', 14)">Add to Cart</button>
+    </div>
+    <div class="dish">
+      <img src="HotPot.webp" alt="">
+      <p>Thai hot and sour hot pot<br>Price : $25</p>
+      <button onclick="addToCart('Thai hot pot', 25)">Add to Cart</button>
+    </div>
+  </section>
+
+  <!-- Cart -->
+  <section class="cart">
+    <h3>Your Cart</h3>
+    <ul id="cart-items"></ul>
+    <p id="total">Total: $0</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Email : NgoXuanTu@gmail.com</p>
+    <p>Address : Dai Hoc FPT, Khu CNC Hoa Lac, Ha Noi</p>
+    <p>© Copyright 2025. NgoXuanTu.com</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

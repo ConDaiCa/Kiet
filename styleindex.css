@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: #ffe4e1;
+}
+header img {
+  height: 50px;
+}
+.search input {
+  padding: 5px;
+}
+.search button {
+  padding: 5px 10px;
+}
+
+/* Navigation */
+nav {
+  background: #ffb6a3;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+nav ul li {
+  margin: 0 15px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+/* Banner + form */
+.banner {
+  display: flex;
+  padding: 20px;
+}
+.banner img {
+  width: 70%;
+}
+.form {
+  background: #ffeaea;
+  padding: 20px;
+  margin-left: 20px;
+  flex: 1;
+}
+.form input, .form button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+/* Dishes */
+.dishes {
+  text-align: center;
+  padding: 20px;
+}
+.dishes h2 {
+  color: orangered;
+}
+.dish {
+  display: inline-block;
+  width: 20%;
+  margin: 5px;
+  border: 1px solid #ddd;
+  padding: 5px;
+}
+.dish img {
+  width: 100%;
+}
+.dish button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: orange;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Cart */
+.cart {
+  background: #fce4ec;
+  padding: 20px;
+}
+.cart ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #ffb6a3;
+}
